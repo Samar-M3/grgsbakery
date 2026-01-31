@@ -127,7 +127,7 @@ async def get_menu_items(category: Optional[str] = None):
     return items
 
 
-@api_router.post("/menu", response_model=MenuItem)
+@api_router.post("/menu", response_model=MenuItem, status_code=201)
 async def create_menu_item(item: MenuItemCreate):
     menu_item = MenuItem(**item.model_dump())
     doc = menu_item.model_dump()
