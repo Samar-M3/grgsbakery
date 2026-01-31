@@ -1,0 +1,138 @@
+{
+  "brand_identity": {
+    "name": "GRGS Bakery",
+    "tone": "Warm, Cozy, Premium, Artisanal",
+    "target_audience": "Local customers in Nepal, celebration planners, dessert lovers",
+    "theme": "light"
+  },
+  "typography": {
+    "headings": {
+      "font_family": "Playfair Display, serif",
+      "weights": ["400", "600", "700"],
+      "usage": "All section titles, hero text, product names"
+    },
+    "body": {
+      "font_family": "Lato, sans-serif",
+      "weights": ["300", "400", "700"],
+      "usage": "Paragraphs, descriptions, UI elements"
+    },
+    "scale": {
+      "h1": "text-5xl md:text-7xl tracking-tight leading-tight",
+      "h2": "text-4xl md:text-5xl tracking-tight",
+      "h3": "text-2xl md:text-3xl font-semibold",
+      "p": "text-base md:text-lg leading-relaxed text-stone-600"
+    }
+  },
+  "colors": {
+    "palette": {
+      "primary": "#8D6E63",
+      "primary_foreground": "#FFFFFF",
+      "secondary": "#F5E6D3",
+      "secondary_foreground": "#2D2424",
+      "accent": "#D4A373",
+      "accent_foreground": "#FFFFFF",
+      "background": "#FDFBF7",
+      "foreground": "#2D2424",
+      "muted": "#F2F0EB",
+      "muted_foreground": "#78716C",
+      "card": "#FFFFFF",
+      "card_foreground": "#2D2424",
+      "border": "#E6E1DB"
+    },
+    "usage": {
+      "background": "bg-[#FDFBF7]",
+      "text_main": "text-[#2D2424]",
+      "text_muted": "text-[#78716C]",
+      "button_primary": "bg-[#8D6E63] hover:bg-[#795E54] text-white",
+      "button_secondary": "bg-[#F5E6D3] hover:bg-[#EBDCC9] text-[#2D2424]"
+    }
+  },
+  "visual_enhancers": {
+    "radius": {
+      "default": "rounded-2xl",
+      "button": "rounded-full",
+      "card": "rounded-3xl"
+    },
+    "shadows": {
+      "soft": "shadow-[0_8px_30px_rgb(0,0,0,0.04)]",
+      "hover": "shadow-[0_8px_30px_rgb(0,0,0,0.08)]",
+      "card": "shadow-sm hover:shadow-md transition-shadow duration-300"
+    },
+    "glassmorphism": {
+      "nav": "backdrop-blur-md bg-white/70 border-b border-white/20",
+      "overlay": "backdrop-blur-sm bg-black/5"
+    },
+    "animations": {
+      "hover_lift": "transition-transform duration-300 hover:-translate-y-1",
+      "fade_in": "animate-in fade-in duration-700",
+      "slide_up": "animate-in slide-in-from-bottom-8 duration-700"
+    }
+  },
+  "layout_strategies": {
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "section_spacing": "py-20 md:py-32",
+    "grid_bento": "grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8",
+    "grid_products": "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8"
+  },
+  "components": {
+    "buttons": {
+      "base": "inline-flex items-center justify-center rounded-full text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 h-11 px-8",
+      "primary": "bg-[#8D6E63] text-white hover:bg-[#755a50] shadow-lg hover:shadow-xl hover:-translate-y-0.5 transition-all duration-300",
+      "outline": "border-2 border-[#8D6E63] text-[#8D6E63] hover:bg-[#8D6E63] hover:text-white transition-all duration-300"
+    },
+    "cards": {
+      "product": "group relative overflow-hidden rounded-3xl bg-white shadow-sm hover:shadow-xl transition-all duration-500 border border-[#E6E1DB]",
+      "feature": "p-8 rounded-3xl bg-[#F5E6D3]/30 border border-[#E6E1DB] hover:bg-[#F5E6D3]/50 transition-colors"
+    },
+    "navigation": {
+      "wrapper": "fixed top-0 w-full z-50 transition-all duration-300",
+      "scrolled": "bg-white/80 backdrop-blur-md shadow-sm py-4",
+      "transparent": "bg-transparent py-6"
+    }
+  },
+  "image_urls": {
+    "hero": {
+      "url": "https://images.unsplash.com/photo-1764522234414-4f64d672d422?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzV8MHwxfHNlYXJjaHw0fHxoYXBweSUyMHBlcnNvbiUyMGVhdGluZyUyMHBhc3RyeSUyMGluJTIwY296eSUyMGNhZmV8ZW58MHx8fHwxNzY5ODY3NzI2fDA&ixlib=rb-4.1.0&q=85",
+      "alt": "Cozy bakery treats and warm atmosphere",
+      "category": "hero"
+    },
+    "featured_cake": {
+      "url": "https://images.unsplash.com/photo-1624802674607-93bedb6cb1aa?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MTN8MHwxfHNlYXJjaHwxfHxwcmVtaXVtJTIwY2hvY29sYXRlJTIwY2FrZSUyMHNsaWNlJTIwZWxlZ2FudCUyMHBsYXRlZHxlbnwwfHx8fDE3Njk4Njc2ODZ8MA&ixlib=rb-4.1.0&q=85",
+      "alt": "Premium chocolate cake slice",
+      "category": "menu_highlight"
+    },
+    "cupcakes_display": {
+      "url": "https://images.unsplash.com/photo-1672518478295-0e684ead1483?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTF8MHwxfHNlYXJjaHwxfHxwYXN0ZWwlMjBjdXBjYWtlcyUyMGRpc3BsYXklMjBiYWtlcnl8ZW58MHx8fHwxNzY5ODY3NjkxfDA&ixlib=rb-4.1.0&q=85",
+      "alt": "Pastel cupcakes and macaroons display",
+      "category": "gallery"
+    },
+    "baker_action": {
+      "url": "https://images.unsplash.com/photo-1738717201678-412395e65b36?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTZ8MHwxfHNlYXJjaHwxfHxiYWtlciUyMGtuZWFkaW5nJTIwZG91Z2glMjBjbG9zZSUyMHVwfGVufDB8fHx8MTc2OTg2NzY5NXww&ixlib=rb-4.1.0&q=85",
+      "alt": "Baker kneading dough",
+      "category": "about_us"
+    },
+    "shop_exterior": {
+      "url": "https://images.unsplash.com/photo-1768607958761-93b29e58ea37?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MTJ8MHwxfHNlYXJjaHwxfHxiYWtlcnklMjBzaG9wJTIwZnJvbnQlMjBleHRlcmlvciUyMGNvenklMjB3YXJtJTIwbGlnaHRpbmd8ZW58MHx8fHwxNzY5ODY3NzMwfDA&ixlib=rb-4.1.0&q=85",
+      "alt": "Cozy bakery shop exterior at night",
+      "category": "contact"
+    }
+  },
+  "instructions_to_main_agent": [
+    "Use 'Playfair Display' for all headings to establish the premium bakery brand.",
+    "Implement the 'Bento' grid for the menu section to avoid a boring list view.",
+    "Ensure the 'Order Custom Cake' form uses Shadcn components but styled with rounded-2xl and warm border colors.",
+    "The WhatsApp floating button must be visible on all pages (bottom-right), using brand green or a neutral tone with the icon.",
+    "Use the provided image URLs strictly. Do not use placeholders.",
+    "For the 'About' section, use the 'baker_action' image in an asymmetrical layout (e.g., image on left, text overlapping on right).",
+    "Ensure mobile responsiveness is prioritized (stack grids to 1 column).",
+    "Add 'data-testid' to all interactive elements (buttons, links, inputs)."
+  ],
+  "universal_guidelines": [
+    "Do not use generic centered layouts. Use asymmetry to create tension and interest.",
+    "Use 2-3x more spacing than typical designs (e.g., py-32 for sections).",
+    "Never use pure black (#000000). Use the dark brown (#2D2424) provided.",
+    "Add micro-interactions: buttons should lift on hover, images should have a subtle zoom effect.",
+    "Use 'sonner' for toast notifications (e.g., 'Added to cart').",
+    "Do not use 'Inter' font. Use 'Lato' for body text."
+  ]
+}
