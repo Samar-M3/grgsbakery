@@ -159,7 +159,7 @@ async def get_bestsellers():
     return items
 
 
-@api_router.post("/orders", response_model=Order)
+@api_router.post("/orders", response_model=Order, status_code=201)
 async def create_order(order: OrderCreate):
     order_obj = Order(**order.model_dump())
     doc = order_obj.model_dump()
